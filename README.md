@@ -212,7 +212,7 @@ Security, privacy, and account integrity are core engineering pillars of Litecor
 
 ## 📦 Downloads & Releases
 
-Pre-compiled production binaries are available under [GitHub Releases](https://github.com/Ak4ai/Litecord/releases):
+Pre-compiled production binaries are available under [GitHub Releases](https://github.com/Chron0Pix3l/Litecord-OLED/releases):
 
 | Distribution | File | Details |
 | :--- | :--- | :--- |
