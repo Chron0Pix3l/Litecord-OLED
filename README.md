@@ -1,7 +1,8 @@
 <div align="center">
 
-# Litecord 🚀
+# Litecord 🚀 OLED
 ### Ultra-Lightweight, High-Performance Native Discord Client for Gamers
+###### This is a fork of the original I made just so I can have an oled/amoled/onyx version, because after using discords Onyx mode for so long regular dark-mode looks so bunz
 
 [![Website](https://img.shields.io/badge/Website-ak4ai.github.io%2FLitecord-5865F2.svg?style=flat-square&logo=googlechrome&logoColor=white)](https://ak4ai.github.io/Litecord/)
 [![GitHub Release](https://img.shields.io/github/v/release/Ak4ai/Litecord?style=flat-square&color=blueviolet)](https://github.com/Ak4ai/Litecord/releases)
